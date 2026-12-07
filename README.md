@@ -1,24 +1,3 @@
-
-<div align="center">
-
-# 🐸 VerandaLavanda Chat
-
-### Лавандовая веранда
-
-Мультичат для стримеров и зрителей
-
-![Version](https://img.shields.io/badge/Версия-0.16.3-9575CD?style=for-the-badge)
-![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=for-the-badge)
-![Status](https://img.shields.io/badge/Статус-Public%20Beta-B89B60?style=for-the-badge)
-
-[**Скачать приложение**](https://github.com/VerandaLavanda/VerandaLavanda-Chat/releases)
-
-</div>
-
----
-
-## О приложении
-
 <div align="center">
 
 <img src="./frog-knight.jpg" width="150" alt="Рыцарь">
