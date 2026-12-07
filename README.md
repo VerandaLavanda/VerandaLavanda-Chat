@@ -19,9 +19,27 @@
 
 ## О приложении
 
-**VerandaLavanda Chat** — приложение, объединяющее стриминговые площадки, общение и игровой мир «Лавандовых хроник».
+<div align="center">
 
-Создано для стримеров, модераторов и зрителей.
+<img src="./frog-knight.jpg" width="150" alt="Рыцарь">
+<img src="./frog-archer.jpg" width="150" alt="Лучница">
+
+# VerandaLavanda Chat
+
+### Лавандовая веранда
+
+Мультичат для стримеров и зрителей
+
+**v0.16.3 · Windows 10/11 x64 · Public Beta**
+
+[**⬇ Скачать VerandaLavanda Chat**](https://github.com/VerandaLavanda/VerandaLavanda-Chat/releases/download/v0.16.3/VerandaLavandaChat-0.16.3-win-x64.zip)
+
+[Все версии](https://github.com/VerandaLavanda/VerandaLavanda-Chat/releases) · [Обратная связь](https://github.com/VerandaLavanda/VerandaLavanda-Chat/issues)
+
+</div>
+
+---
+
 
 ## Поддерживаемые площадки
 
